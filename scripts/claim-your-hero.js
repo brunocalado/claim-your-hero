@@ -81,6 +81,8 @@ Hooks.once("init", () => {
     // Disabling sheet access ends viewing, so reconcile away every pending grant.
     // Enabling needs no action: access is now granted on demand per "View" click.
     onChange: async value => {
+      // Before the reconcile, so open screens don't wait on the GM's revocations.
+      rerenderModuleApps();
       if (!value && game.user === game.users.activeGM) await reconcilePendingViews();
     }
   });
