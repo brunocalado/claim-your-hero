@@ -1,6 +1,7 @@
 # Unreleased
 
 - [Fixed] A character sheet opened from the selection screen no longer disappears behind it when clicked.
+- [Fixed] The Back button in the hero panel is no longer cut off in languages with longer labels.
 
 # 0.1.4
 

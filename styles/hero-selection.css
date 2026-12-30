@@ -262,17 +262,25 @@
     }
 
     .detail-actions {
-      display: flex;
+      /* A grid, not a flex row: longer translations pushed the last button out of the panel, and
+         flex-wrap would leave Back alone on a second row as the widest button. */
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 0.5rem;
       padding: 0.75rem 1rem;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
       flex-shrink: 0;
 
       button {
-        flex: 1;
         padding: 0.5rem;
         cursor: pointer;
         white-space: nowrap;
+      }
+
+      /* An odd count (three buttons, or Back alone) gives the first one the whole row,
+         so the rest always pair up in equal halves. */
+      button:first-child:nth-last-child(odd) {
+        grid-column: 1 / -1;
       }
 
       .confirm {
