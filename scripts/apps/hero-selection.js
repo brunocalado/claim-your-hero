@@ -309,8 +309,8 @@ export class HeroSelectionApp extends HandlebarsApplicationMixin(ApplicationV2) 
    * Open the actor sheet for the currently selected hero. View access is granted
    * on demand: the first time this player opens a hero's sheet, the active GM is
    * asked (via the `grantView` query) to grant OBSERVER and flag the grant for
-   * later cleanup. The selection overlay sits at z-index 9998; the sheet window is
-   * pushed above it after render so it is not hidden behind the overlay.
+   * later cleanup. The selection overlay opens at z-index 9998; after the sheet
+   * renders, the overlay is lowered just below it so the sheet is not hidden.
    * Bound via `DEFAULT_OPTIONS.actions`.
    * @returns {Promise<void>}
    */
@@ -341,12 +341,16 @@ export class HeroSelectionApp extends HandlebarsApplicationMixin(ApplicationV2) 
       }
     }
     await actor.sheet.render({ force: true });
-    // Give the sheet one tick to mount its element, then promote its z-index above the overlay.
-    setTimeout(() => {
-      const el = actor.sheet.element;
-      if (!el) return;
-      (el instanceof HTMLElement ? el : el[0])?.style.setProperty("z-index", "9999");
-    }, 0);
+    // Core rewrites a window's z-index from its own counter on every click, so raising the sheet
+    // does not last. Drop the overlay just below the sheet instead: it stays above windows that
+    // were already open, and anything opened from the sheet lands in front.
+    // A low z-index in the CSS would not do: core opens User Configuration by itself for players
+    // with no character, and that window would cover this screen. Pinning the sheet with
+    // !important would leave its item sheets and dialogs behind the overlay.
+    actor.sheet.bringToFront();
+    const el = actor.sheet.element;
+    const root = el instanceof HTMLElement ? el : el?.[0];
+    if (root) this.element.style.zIndex = String(Number(getComputedStyle(root).zIndex) - 1);
   }
 
   /**

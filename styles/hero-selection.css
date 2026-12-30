@@ -3,7 +3,8 @@
 .claim-your-hero.hero-selection {
   position: fixed;
   inset: 0;
-  /* Above the core interface layers, below tooltips/notifications (9999+). */
+  /* Above the core interface layers, below tooltips/notifications (9999+).
+     Lowered inline by _onViewSheet while a sheet is being viewed. */
   z-index: 9998;
   display: flex;
   flex-direction: column;

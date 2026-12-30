@@ -1,3 +1,7 @@
+# Unreleased
+
+- [Fixed] A character sheet opened from the selection screen no longer disappears behind it when clicked.
+
 # 0.1.4
 
 ### Changed
