@@ -2,253 +2,135 @@
 
 > 🇧🇷 **Leia este README em Português:** [versão traduzida (pt-BR)](docs/README-ptbr.md)
 
-**Turn character selection into a moment your players will remember.**
-
-Claim Your Hero replaces the usual "the GM assigns you a character" routine with a cinematic, interactive selection screen — players browse a gallery of heroes, pick the one that calls to them, and lock in their claim in real time.
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate-red?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/mestredigital)
-
----
-
-## 🎬 Watch It in Action
-
-See the module in action in this overview video:
-
-[![Claim Your Hero — overview video](https://img.youtube.com/vi/5CCyTKubE1A/maxresdefault.jpg)](https://youtu.be/5CCyTKubE1A)
-
----
-
-## ✨ What It Does
-
-When your players connect to the session, they are greeted with a **full-screen hero gallery**. Each card shows a portrait and a name. Hovering reveals more; clicking opens a rich detail panel with the description you wrote — and the **roles** that hero can fill. Players then hit **Claim this Hero** to make it theirs.
-
-The moment a hero is claimed, Foundry automatically:
-
-- Grants the player **Owner** permission on that Actor
-- Sets that Actor as their **assigned character**
-- Locks the hero out so no one else can grab it
-
-No manual permission wrangling. No back-and-forth in chat. Just pick and play.
-
----
-
-## 🖼️ The Selection Screen
+At the start of a game, your players see the heroes you prepared on a full screen. They read about each one, see who else is looking at the same hero and claim the one they want. The module makes it their character, with Owner permission, so you set nothing by hand.
 
 ![The hero selection screen — a full-screen gallery of hero cards with a detail panel on the right](docs/pick-hero.webp)
 
-The gallery is **full-screen and frameless** — it fills the entire browser window so nothing distracts from the drama of choosing a hero. You can even set a custom **image or video background** behind it (see [Settings](#️-settings)).
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Donate-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mestredigital) [![More Modules](https://img.shields.io/badge/Foundry%20VTT-More%20Modules-red?style=for-the-badge&logo=gamepad)](https://mestredigital.online/pages/projetos-en)
 
-Each hero has two independent images you can configure:
+## Video
 
-| Image slot | Where it appears |
-|---|---|
-| **Card image** | The hero grid thumbnail (always square) |
-| **Detail image** | The large artwork shown in the side panel when a player selects the hero |
+[![Claim Your Hero — overview video](https://img.youtube.com/vi/5CCyTKubE1A/maxresdefault.jpg)](https://youtu.be/5CCyTKubE1A)
 
-Both slots fall back to the Actor portrait if left empty, so you only fill them in when you want something different.
+## What the players do
 
-### Role badges & composition guidance
+The screen fills the browser window. Each card shows a portrait, a name and the icons of the roles that hero can fill. Hover an icon to read what the role does.
 
-- **Role badges** — heroes you have tagged with roles wear small badges on their card and in the detail panel, so players can see at a glance who tanks, who heals, and who deals damage.
-- **Composition bar** — when you set a recommended party composition, a bar lists the roles the party should cover and marks each as **✅ covered** or **⚠️ missing** as heroes are claimed. Picking a hero becomes about filling team gaps, not just looks.
+1. Click a card. A side panel opens with the large artwork and the description.
+2. Click **Claim this Hero**. A GM has to be connected to confirm it.
 
-See [Team Roles & Composition](#-team-roles--composition) for how to set these up.
+The player becomes Owner of that Actor, it is set as their assigned character, and nobody else can claim it.
 
-### Contesting a pick
+Several players can browse at the same time. When two of them are looking at the same hero, the card shows who is interested, and the first to confirm gets it.
 
-Multiple players can browse at the same time. If two players are eyeing the same hero, a small indicator appears on the card — **first to confirm wins**.
+A player who already has a hero sees it marked as **Your Hero** when the screen opens again, for example after you click **Show Players**. The **Release Hero** button in its panel returns the hero to the others, and the player can pick another.
 
-### Already have a hero?
+With **Allow Viewing Character Sheets** on, unclaimed heroes also have a **View Character Sheet** button. The player who clicks it gets Observer permission for that hero only. Several players can look at the same sheet at once.
 
-If you re-open the selection screen for a player who has already claimed someone (for example with **Show Players**), their current hero is highlighted as **Your Hero**. Its detail panel gains a **Release Hero** button — one click returns the hero to the pool and frees the player to immediately pick another.
+## Setting up the roster
 
----
-
-## 🎭 Team Roles & Composition
-
-Optional, but powerful for groups that care about a balanced party.
-
-![The Team Roles editor — the role catalog on the left and the recommended composition on the right](docs/config-roles.webp)
-
-Open **Settings → Module Settings → Team Roles → Configure Roles** — or just hit the **Roles** button right inside the Roster panel — to manage your role catalog and the recommended composition side by side.
-
-### The role catalog
-
-- Ships pre-seeded with **eight ready-to-use roles**: Tank, Healer, Melee DPS, Ranged DPS, Support, Controller, Scout, and Face.
-- Edit any role **inline** — change its name and description in place, or click its icon to pick any image with the File Picker (the preview updates live).
-- **Add Role** to create your own; **Reset to Defaults** restores the shipped set (with confirmation).
-- Delete roles you don't use — removed roles are cleanly dropped from every hero tag and from the recommendation, with no stale data left behind.
-
-### Recommended composition
-
-Right beside the catalog, tick the roles your party *should* cover. Players see this list on the selection screen, with gaps highlighted, so the group can coordinate instead of all doubling up on the same archetype.
-
-### Tagging heroes
-
-In each hero's presentation editor, mark which roles that hero can play. Those tags drive the badges on the selection screen and the covered/missing math in the composition bar.
-
----
-
-## 🛠️ The GM Panel
-
-Everything is managed from a single **Roster** panel you open from the module settings. It is split into two columns:
+Open **Game Settings → Configure Settings → Claim Your Hero** and click **Configure Roster**. Players are on the left, with a green dot for those connected and their current character. Heroes are on the right.
 
 ![The GM Roster panel — players and their assigned characters on the left, available heroes on the right](docs/config-screen.webp)
 
-**👥 Players (left)** — every non-GM user in your world, with a green dot for connected players and a slot showing their current character.
+Drag an Actor from the sidebar or from a compendium onto the **Available Heroes** area. You can also drop an Actor folder to add everything in it, subfolders included. Actors from a compendium are imported into the world for you.
 
-**🦸 Available Heroes (right)** — all the Actors you have queued up for selection.
-
-### Adding heroes is effortless
-
-Drag any Actor directly onto the **Available Heroes** drop zone — from the sidebar or straight out of a Compendium. Drop an entire **Actor Folder** (including its subfolders) to add every hero inside it at once. The module imports Compendium Actors into the world automatically, no manual steps needed.
-
-### Per-hero presentation
-
-Click the ✏️ **Edit** button on any hero row to customise:
+The pencil button on a hero opens its presentation editor.
 
 ![The per-hero presentation editor — card and detail images, a rich-text description, and role checkboxes](docs/config-actor.webp)
 
-- **Card image** — thumbnail shown on the selection grid, with a live preview
-- **Detail image** — larger artwork shown when a player opens the hero's detail panel, with a live preview
-- **Description** — rich-text field (bold, italics, links, whatever you need) shown when a player inspects the hero. A **Description Source** picker lets each hero inherit the global setting, read from its Actor sheet, or use the custom text only (see [Descriptions from the Actor Sheet](#-descriptions-from-the-actor-sheet))
-- **Roles** — tick which roles this hero can fill
+| Field | Where it appears |
+|---|---|
+| **Card Image** | The square thumbnail in the gallery. Empty means the Actor portrait. |
+| **Detail Image** | The large artwork in the side panel. Empty means the card image. |
+| **Description** | The text players read in the side panel. |
+| **Description Source** | Where that text comes from (see [Descriptions from the Actor sheet](#descriptions-from-the-actor-sheet)). |
+| **Roles** | The roles this hero can fill. |
 
-### 👁️ Hide heroes selectively
+The rest of what you can do in this panel:
 
-Toggle the visibility button on any hero to **hide it from the player gallery** without removing it from the roster. Hidden heroes stay invisible to players until you reveal them — perfect for mid-campaign reveals or keeping spoiler characters off-screen until the right dramatic moment.
+- Hide a hero from the players without removing it from the roster, which is useful for a character who shows up in the middle of a campaign.
+- Drag a hero onto a player to assign it directly, without the selection screen. You are asked to confirm.
+- Unassign a player's character. Their ownership is removed and the hero is available again.
+- Click **Show Players** to open the screen for every connected player, or use the button on a player's row to open it for that player only.
+- Click **Preview** to see the screen yourself before your players do.
 
-### Direct assignment
+### Sheet permissions
 
-Need to skip the selection screen entirely? Drag a hero row directly onto a player's slot and confirm the pop-up. The module handles ownership and character linking in one step.
+Claiming a hero does not remove the views that player opened on other heroes. Each hero shows an eye with the number of players who can view it, and hovering it lists their names. **Clean Permissions** removes these views in one click. While there are views pending, the Actors directory also has a button that takes you to this panel.
 
-### Releasing a claim
+The pending views are also removed when you turn **Allow Viewing Character Sheets** off and when the world loads. The permission goes back to the Actor's default. A player's claimed hero is not affected.
 
-Changed your mind? Click the **Unassign** button next to any player's claimed character to release the hero — ownership is revoked and the hero returns to the available list automatically. (Players can also release their own hero from the selection screen — see [Already have a hero?](#already-have-a-hero))
+## Roles and party composition
 
-### Letting players inspect sheets
+Roles are optional. They help a group that wants a balanced party.
 
-When **Allow Viewing Character Sheets** is on, players get a **View Character Sheet** button on each unclaimed hero. Access is granted **on demand** — only to the player who clicks View, and only for that hero (several players can peek at the same hero at once). It is revoked automatically when the hero is claimed.
+![The Team Roles editor — the role catalog on the left and the recommended composition on the right](docs/config-roles.webp)
 
-The Roster panel keeps this tidy for you:
+Click **Configure Roles** in the module settings, or **Roles** in the Roster panel. The module starts with eight roles: Tank, Healer, Melee DPS, Ranged DPS, Support, Controller, Scout and Face. You can change the name, description and icon of each one, add your own with **Add Role**, delete the ones you do not use, or go back to the original set with **Reset to Defaults**. A deleted role disappears from the heroes and from the recommendation.
 
-- Each hero shows an **👁️ eye indicator** with the number of players who can currently view it; hover to see exactly who.
-- The **Clean Permissions** button revokes every outstanding view in one click.
-- Whenever players still hold pending view permissions, a GM-only shortcut button (with an alert dot) appears in the **Actors directory header** and jumps straight to this panel.
+Next to the list, tick the roles your party should cover. The selection screen then shows a bar with those roles and marks each one as covered or missing as heroes are claimed.
 
-Cleanup is also automatic: dangling grants are healed on world load, and turning the setting off clears them all. Revoked access falls back to the world's **Default** ownership rather than being pinned to "None".
+## Descriptions from the Actor sheet
 
-### Pushing the screen to players
+Players normally read the text you write in the presentation editor. The module can also read it from the Actor sheet, so you keep it in one place only. Click **Description** in the Roster panel:
 
-- **Show Players** — sends the selection screen to every connected player at once.
-- **Open for [Player]** — push it to one specific player from their row.
-- **Preview** — opens a local read-only preview on your own screen so you can check how the roster looks before going live.
+- **Read Description from Actor Sheet** is the default for heroes set to inherit. When the field on the sheet is empty, your custom text is shown.
+- **Actor Description Field** is the path of the field to read, for example `system.details.biography.value`. It is filled in for dnd5e and Daggerheart. In other systems you type it, and the panel has a link to ask for built-in support. **Reset Field to Default** brings the original path back.
 
----
+GM secrets in the Actor's description are not shown to players.
 
-## 📝 Descriptions from the Actor Sheet
-
-By default, the description players read is the rich text you write in each hero's presentation editor. But you can also pull it **straight from the Actor's character sheet**, so the text lives in just one place.
-
-Hit the **Description** button in the Roster panel to configure this:
-
-- **Read Description from Actor Sheet** — the global default for heroes left on *Inherit*. When on, a hero's description is read from its Actor sheet, falling back to the custom text when the sheet's field is empty.
-- **Actor Description Field** — the dot-path of the field to read (e.g. `system.details.biography.value`). The module **auto-detects your game system** and pre-fills the right path for supported systems (currently **dnd5e** and **Daggerheart**); unsupported systems get a notice with a link to request built-in support, plus a **Reset Field to Default** button.
-
-GM secrets in the Actor's description are stripped before players ever see it.
-
-### Per-hero override
-
-Each hero's presentation editor has a **Description Source** picker that overrides the global setting for that one hero:
+Each hero can override the global choice with **Description Source**:
 
 | Mode | What it shows |
 |---|---|
-| **Inherit from global setting** | Follows the toggle above |
-| **From Actor sheet (custom as fallback)** | Always reads the sheet, using the custom text when the sheet is empty |
-| **Custom text only** | Always uses the text you wrote, ignoring the sheet |
+| **Inherit from global setting** | Follows the setting above |
+| **From Actor sheet (custom as fallback)** | The sheet, or your text when the sheet is empty |
+| **Custom text only** | Your text |
 
----
+## Sounds and background
 
-## 🔊 Atmospheric Sounds
+**Configure Sounds** sets the sound played when the cursor is over a card, when a hero is selected and when a claim is confirmed, plus one volume for all three. Any audio file in your Foundry data works.
 
-The selection screen plays subtle sound cues to heighten the mood:
+**Configure Background** puts an image or a looping video behind the gallery. Videos play without sound. A dark overlay with adjustable opacity keeps the cards readable. The same panel changes the title at the top of the screen. Changes show up on the players' screens right away.
 
-| Cue | When |
+## Settings
+
+All of them are in **Game Settings → Configure Settings → Claim Your Hero**.
+
+| Button | What it opens |
 |---|---|
-| **Hover** | Cursor moves over a hero card |
-| **Select** | Detail panel opens |
-| **Confirm** | A hero is claimed |
-
-All three sounds and the master volume are configurable from **Selection Sounds** in the module settings. You can point each cue to any audio file in your Foundry data folder.
-
----
-
-## 🎨 Selection Screen Background
-
-Give the gallery a backdrop from **Settings → Module Settings → Selection Background → Configure Background**:
-
-- Supports static **images** (`.jpg`, `.png`, `.webp`, …) and looping **videos** (`.mp4`, `.webm`); videos always play muted.
-- An adjustable **dark overlay** (0–100% opacity) sits between the background and the content, keeping hero cards and text readable at any background brightness.
-- Changes broadcast to all connected clients immediately — the selection screen updates live, no reload required.
-
----
-
-## ⚙️ Settings
-
-Claim Your Hero is configured from **Settings → Module Settings**. Four panels handle the heavy lifting:
-
-| Panel | What it opens |
-|---|---|
-| **Hero Roster → Configure Roster** | The GM Roster panel (players, heroes, assignment) |
-| **Team Roles → Configure Roles** | The role catalog and recommended composition |
-| **Selection Sounds → Configure Sounds** | Hover / select / confirm cues and volume |
-| **Selection Background → Configure Background** | Image or video backdrop for the gallery |
-
-Plus two world toggles:
+| **Configure Roster** | Players, heroes and assignments |
+| **Configure Roles** | The roles and the recommended composition |
+| **Configure Sounds** | The three sounds and the volume |
+| **Configure Background** | The background and the screen title |
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Open Selection Automatically** | On | Shows the screen to players who connect without an assigned character (requires at least one hero in the roster) |
-| **Allow Viewing Character Sheets** | On | Lets players open a hero's full character sheet from the selection screen. Observer access is granted on demand only to the player who clicks View, and is cleared again once they claim a hero, when the setting is turned off, or on the next world load. |
+| **Open Selection Automatically** | On | Opens the screen for players who connect without a character, when the roster has at least one hero |
+| **Allow Viewing Character Sheets** | On | Lets players open a hero's sheet from the selection screen |
 
----
+## Installation
 
-## ⚡ Real-Time & Conflict-Free
-
-Claim Your Hero uses Foundry's native socket layer and query system so every pick is visible to all connected clients the instant it happens. The GM client acts as the authority: when a player confirms, the claim is validated server-side before any permissions change — eliminating race conditions even when two players click simultaneously.
-
----
-
-## 🚀 Getting Started
-
-1. Install the module and enable it in your world.
-2. Open **Settings → Module Settings → Hero Roster → Configure Roster**.
-3. Drag your Actors (from the sidebar, a folder, or a Compendium) into the **Available Heroes** zone.
-4. Optionally customise each hero's images, description, and roles with the ✏️ button.
-5. (Optional) Set up **Team Roles** and a **recommended composition** so players can balance the party.
-6. Use **Preview** to see how the gallery looks before your players do.
-7. When your players connect, the selection screen opens automatically — or push it manually with **Show Players**.
-8. Watch them argue over who gets the paladin.
-
----
-
-## 🚀 Installation
-
-Install via the Foundry VTT Module browser or use this manifest link:
+Claim Your Hero needs Foundry VTT v14. Install it from the module browser, or use this manifest link:
 
 ```
-https://raw.githubusercontent.com/brunocalado/claim-your-hero/main/module.json
+https://github.com/brunocalado/claim-your-hero/releases/latest/download/module.json
 ```
 
----
+Then:
 
-## 🐛 Bug Reports & Feature Requests
+1. Enable the module in your world.
+2. Open the roster and drag your Actors into it.
+3. Set images, descriptions and roles if you want them.
+4. Check the result with **Preview**.
+5. When your players connect, the screen opens for those without a character.
+
+## Bug reports and feature requests
 
 https://github.com/brunocalado/claim-your-hero/issues
 
----
-
-## 📜 Credits & License
+## Credits & license
 
 Released under the [LICENSE](LICENSE).
 

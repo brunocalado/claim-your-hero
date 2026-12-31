@@ -214,7 +214,7 @@ O Claim Your Hero usa a camada de socket nativa e o sistema de consultas do Foun
 Instale pelo navegador de Módulos do Foundry VTT ou use este link de manifesto:
 
 ```
-https://raw.githubusercontent.com/brunocalado/claim-your-hero/main/module.json
+https://github.com/brunocalado/claim-your-hero/releases/latest/download/module.json
 ```
 
 ---
