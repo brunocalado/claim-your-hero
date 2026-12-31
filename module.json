@@ -3,12 +3,11 @@
   "title": "Claim Your Hero",
   "version": "0.1.4",
   "description": "An immersive hero selection screen: the GM builds a roster of Actors and players claim their character in real time, contesting picks until they confirm.",
-
   "compatibility": {
     "minimum": "14",
-    "verified": "14"
+    "verified": "14",
+    "maximum": "14"
   },
-
   "authors": [
     {
       "name": "Mestre Digital",
@@ -16,23 +15,41 @@
       "flags": {}
     }
   ],
-
-  "esmodules": ["scripts/claim-your-hero.js"],
+  "esmodules": [
+    "scripts/claim-your-hero.js"
+  ],
   "styles": [
-    "styles/base.css",
-    "styles/roster-config.css",
-    "styles/role-config.css",
-    "styles/hero-editor.css",
-    "styles/hero-selection.css",
-    "styles/sound-config.css",
-    "styles/visual-config.css",
-    "styles/description-config.css"
+    {
+      "src": "styles/base.css"
+    },
+    {
+      "src": "styles/roster-config.css"
+    },
+    {
+      "src": "styles/role-config.css"
+    },
+    {
+      "src": "styles/hero-editor.css"
+    },
+    {
+      "src": "styles/hero-selection.css"
+    },
+    {
+      "src": "styles/sound-config.css"
+    },
+    {
+      "src": "styles/visual-config.css"
+    },
+    {
+      "src": "styles/description-config.css"
+    }
   ],
   "languages": [
     {
       "lang": "en",
       "name": "English",
-      "path": "lang/en.json"
+      "path": "lang/en.json",
+      "flags": {}
     },
     {
       "lang": "pt-BR",
@@ -41,10 +58,9 @@
       "flags": {}
     }
   ],
-
   "socket": true,
-
   "url": "https://github.com/brunocalado/claim-your-hero",
-  "manifest": "https://raw.githubusercontent.com/brunocalado/claim-your-hero/main/module.json",
-  "download": "https://codeload.github.com/brunocalado/claim-your-hero/zip/main"
+  "manifest": "https://github.com/brunocalado/claim-your-hero/releases/latest/download/module.json",
+  "download": "https://github.com/brunocalado/claim-your-hero/releases/download/0.1.4/module.zip",
+  "flags": {}
 }
