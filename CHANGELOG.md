@@ -3,6 +3,7 @@
 - [Fixed] A character sheet opened from the selection screen no longer disappears behind it when clicked.
 - [Fixed] The Back button in the hero panel is no longer cut off in languages with longer labels.
 - [Fixed] Turning character sheet access on or off now updates selection screens that are already open.
+- [Added] Hovering a role icon on a hero now shows the role's description below its name.
 
 # 0.1.4
 

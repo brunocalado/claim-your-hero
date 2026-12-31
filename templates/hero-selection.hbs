@@ -40,7 +40,8 @@
       {{#if this.roles.length}}
       <div class="role-badges">
         {{#each this.roles}}
-        <span class="role-badge" data-tooltip="{{this.name}}">
+        <span class="role-badge" data-tooltip-class="claim-your-hero role-tooltip"
+              data-tooltip-html="<strong>{{this.name}}</strong>{{this.description}}">
           {{#if this.img}}<img src="{{this.img}}" alt="{{this.name}}">{{else}}<i class="fa-solid fa-masks-theater"></i>{{/if}}
         </span>
         {{/each}}
@@ -98,7 +99,8 @@
       {{#if selected.roles.length}}
       <div class="role-badges detail-badges">
         {{#each selected.roles}}
-        <span class="role-badge" data-tooltip="{{this.name}}">
+        <span class="role-badge" data-tooltip-class="claim-your-hero role-tooltip"
+              data-tooltip-html="<strong>{{this.name}}</strong>{{this.description}}">
           {{#if this.img}}<img src="{{this.img}}" alt="{{this.name}}">{{else}}<i class="fa-solid fa-masks-theater"></i>{{/if}}
         </span>
         {{/each}}

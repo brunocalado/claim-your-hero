@@ -495,3 +495,10 @@
     animation: none;
   }
 }
+
+/* Core renders tooltips outside the app, so this carries the module scope class itself. */
+.claim-your-hero.role-tooltip strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--claim-your-hero-accent);
+}
