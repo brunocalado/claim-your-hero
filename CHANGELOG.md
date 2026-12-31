@@ -1,3 +1,7 @@
+# Unreleased
+
+- [Fixed] The description of the "Allow Viewing Character Sheets" setting now says correctly when view permissions are cleared.
+
 # 0.1.5
 
 - [Fixed] A character sheet opened from the selection screen no longer disappears behind it when clicked.

@@ -7,7 +7,7 @@
       },
       "SheetAccess": {
         "Name": "Allow Viewing Character Sheets",
-        "Hint": "When enabled, players can open a hero's character sheet from the selection screen. Observer access is granted on demand only to the player who clicks View, and is cleared again (back to Default) once they claim another hero, when this is turned off, or on the next world load."
+        "Hint": "When enabled, players can open a hero's character sheet from the selection screen. Observer access is granted on demand only to the player who clicks View, Claiming a hero does not remove the views opened on other heroes. Those are cleared (back to Default) with Clean Permissions, when this is turned off, or on the next world load."
       },
       "Menu": {
         "Name": "Hero Roster",
