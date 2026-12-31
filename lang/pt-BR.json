@@ -7,7 +7,7 @@
       },
       "SheetAccess": {
         "Name": "Permitir Ver Fichas de Personagem",
-        "Hint": "Quando ativado, os jogadores podem abrir a ficha de um herói pela tela de seleção. O acesso de observador é concedido sob demanda apenas ao jogador que clica em Ver, e é removido novamente (de volta para Padrão) assim que ele reivindica outro herói, quando esta opção é desligada ou no próximo carregamento do mundo."
+        "Hint": "Quando ativado, os jogadores podem abrir a ficha de um herói pela tela de seleção. O acesso de observador é concedido sob demanda apenas ao jogador que clica em Ver. Reivindicar um herói não remove as visualizações abertas em outros heróis. Elas são removidas (de volta para Padrão) com Limpar Permissões, quando esta opção é desligada ou no próximo carregamento do mundo."
       },
       "Menu": {
         "Name": "Lista de Heróis",
