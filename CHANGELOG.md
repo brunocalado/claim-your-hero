@@ -1,4 +1,4 @@
-# Unreleased
+# 0.1.6
 
 - [Fixed] The description of the "Allow Viewing Character Sheets" setting now says correctly when view permissions are cleared.
 
