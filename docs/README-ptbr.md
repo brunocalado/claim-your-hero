@@ -2,230 +2,135 @@
 
 > 🇺🇸 **Read this README in English:** [English version](../README.md)
 
-**Transforme a seleção de personagens em um momento que seus jogadores vão lembrar.**
-
-O Claim Your Hero substitui a rotina de "o Mestre atribui um personagem a você" por uma tela de seleção cinematográfica e interativa — os jogadores percorrem uma galeria de heróis, escolhem aquele que os chama e confirmam sua escolha em tempo real.
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate-red?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/mestredigital)
-
----
-
-## 🎬 Veja em Ação
-
-Veja o módulo funcionando neste vídeo de apresentação:
-
-[![Claim Your Hero — vídeo de apresentação](https://img.youtube.com/vi/5CCyTKubE1A/maxresdefault.jpg)](https://youtu.be/5CCyTKubE1A)
-
----
-
-## ✨ O Que Ele Faz
-
-Quando seus jogadores se conectam à sessão, eles são recebidos por uma **galeria de heróis em tela cheia**. Cada card mostra um retrato e um nome. Passar o mouse revela mais; clicar abre um painel de detalhes rico com a descrição que você escreveu — e as **funções** que aquele herói pode cumprir. Os jogadores então clicam em **Reivindicar este Herói** para torná-lo seu.
-
-No instante em que um herói é reivindicado, o Foundry automaticamente:
-
-- Concede ao jogador a permissão de **Proprietário** sobre aquele Ator
-- Define aquele Ator como o **personagem atribuído** dele
-- Bloqueia o herói para que ninguém mais possa pegá-lo
-
-Sem ajustes manuais de permissão. Sem idas e vindas no chat. É só escolher e jogar.
-
----
-
-## 🖼️ A Tela de Seleção
+No começo do jogo, os jogadores veem em tela cheia os heróis que você preparou. Leem sobre cada um, veem quem mais está olhando para o mesmo herói e reivindicam o que querem. O módulo faz dele o personagem do jogador, com permissão de Proprietário, sem você configurar nada à mão.
 
 ![A tela de seleção de heróis — uma galeria em tela cheia de cards de heróis com um painel de detalhes à direita](pick-hero.webp)
 
-A galeria é **em tela cheia e sem moldura** — ela ocupa toda a janela do navegador para que nada distraia do drama de escolher um herói. Você pode até definir um **fundo de imagem ou vídeo** personalizado atrás dela (veja [Configurações](#️-configurações)).
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Donate-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mestredigital) [![More Modules](https://img.shields.io/badge/Foundry%20VTT-More%20Modules-red?style=for-the-badge&logo=gamepad)](https://mestredigital.online/pages/projetos-en)
 
-Cada herói tem duas imagens independentes que você pode configurar:
+## Vídeo
 
-| Espaço de imagem | Onde aparece |
-|---|---|
-| **Imagem do card** | A miniatura na grade de heróis (sempre quadrada) |
-| **Imagem de detalhe** | A arte grande exibida no painel lateral quando um jogador seleciona o herói |
+[![Claim Your Hero — vídeo de apresentação](https://img.youtube.com/vi/5CCyTKubE1A/maxresdefault.jpg)](https://youtu.be/5CCyTKubE1A)
 
-Ambos os espaços usam o retrato do Ator como alternativa se forem deixados vazios, então você só os preenche quando quiser algo diferente.
+## O que os jogadores fazem
 
-### Distintivos de função e orientação de composição
+A tela ocupa toda a janela do navegador. Cada card mostra um retrato, um nome e os ícones das funções que aquele herói pode cumprir. Passe o mouse sobre um ícone para ler o que a função faz.
 
-- **Distintivos de função** — heróis que você marcou com funções exibem pequenos distintivos no card e no painel de detalhes, para que os jogadores vejam de relance quem tanca, quem cura e quem causa dano.
-- **Barra de composição** — quando você define uma composição de grupo recomendada, uma barra lista as funções que o grupo deve cobrir e marca cada uma como **✅ coberta** ou **⚠️ faltando** conforme os heróis são reivindicados. Escolher um herói passa a ser sobre preencher as lacunas da equipe, não apenas sobre aparência.
+1. Clique em um card. Um painel lateral abre com a arte grande e a descrição.
+2. Clique em **Reivindicar este Herói**. Um Mestre precisa estar conectado para confirmar.
 
-Veja [Funções da Equipe e Composição](#-funções-da-equipe--composição) para saber como configurar isso.
+O jogador vira Proprietário daquele Ator, o Ator é definido como o personagem atribuído dele e ninguém mais pode reivindicá-lo.
 
-### Disputando uma escolha
+Vários jogadores podem navegar ao mesmo tempo. Quando dois deles estão olhando para o mesmo herói, o card mostra quem está interessado, e o primeiro a confirmar leva.
 
-Vários jogadores podem navegar ao mesmo tempo. Se dois jogadores estão de olho no mesmo herói, um pequeno indicador aparece no card — **o primeiro a confirmar leva**.
+Quem já tem um herói o vê marcado como **Seu Herói** quando a tela abre de novo, por exemplo depois que você clica em **Mostrar aos Jogadores**. O botão **Liberar Herói** no painel devolve o herói aos demais, e o jogador pode escolher outro.
 
-### Já tem um herói?
+Com **Permitir Ver Fichas de Personagem** ligado, os heróis não reivindicados também têm um botão **Ver Ficha de Personagem**. Quem clica recebe permissão de Observador só para aquele herói. Vários jogadores podem olhar a mesma ficha ao mesmo tempo.
 
-Se você reabrir a tela de seleção para um jogador que já reivindicou alguém (por exemplo, com **Abrir para Todos os Jogadores**), o herói atual dele é destacado como **Seu Herói**. O painel de detalhes ganha um botão **Liberar Herói** — um clique devolve o herói à reserva e libera o jogador para escolher outro imediatamente.
+## Montando a lista
 
----
-
-## 🎭 Funções da Equipe & Composição
-
-Opcional, mas poderoso para grupos que se importam com um grupo equilibrado.
-
-![O editor de Funções da Equipe — o catálogo de funções à esquerda e a composição recomendada à direita](config-roles.webp)
-
-Abra **Configurações → Configurações de Módulos → Funções da Equipe → Configurar Funções** — ou simplesmente clique no botão **Configurar Funções** dentro do painel da Lista — para gerenciar seu catálogo de funções e a composição recomendada lado a lado.
-
-### O catálogo de funções
-
-- Vem pré-carregado com **oito funções prontas para usar**: Tanque, Curandeiro, DPS Corpo a Corpo, DPS à Distância, Suporte, Controlador, Batedor e Diplomata.
-- Edite qualquer função **diretamente na lista** — altere o nome e a descrição no lugar, ou clique no ícone para escolher qualquer imagem com o Seletor de Arquivos (a pré-visualização atualiza ao vivo).
-- **Adicionar Função** para criar a sua própria; **Restaurar Padrões** restabelece o conjunto original (com confirmação).
-- Exclua as funções que você não usa — funções removidas são descartadas de forma limpa de cada marcação de herói e da recomendação, sem deixar dados obsoletos.
-
-### Composição recomendada
-
-Bem ao lado do catálogo, marque as funções que seu grupo *deve* cobrir. Os jogadores veem essa lista na tela de seleção, com as lacunas destacadas, para que o grupo possa se coordenar em vez de todos dobrarem no mesmo arquétipo.
-
-### Marcando heróis
-
-No editor de apresentação de cada herói, marque quais funções aquele herói pode desempenhar. Essas marcações alimentam os distintivos na tela de seleção e o cálculo de coberto/faltando na barra de composição.
-
----
-
-## 🛠️ O Painel do Mestre
-
-Tudo é gerenciado a partir de um único painel de **Lista** que você abre nas configurações do módulo. Ele é dividido em duas colunas:
+Nas configurações do jogo, na parte do Claim Your Hero, clique em **Configurar Lista**. Os jogadores ficam à esquerda, com um ponto verde para os conectados e o personagem atual de cada um. Os heróis ficam à direita.
 
 ![O painel da Lista do Mestre — jogadores e seus personagens atribuídos à esquerda, heróis disponíveis à direita](config-screen.webp)
 
-**👥 Jogadores (esquerda)** — todos os usuários não-Mestre do seu mundo, com um ponto verde para os jogadores conectados e um espaço mostrando o personagem atual de cada um.
+Arraste um Ator da barra lateral ou de um compêndio para a área **Heróis Disponíveis**. Você também pode soltar uma pasta de Atores para adicionar tudo o que há nela, incluindo subpastas. Atores de compêndio são importados para o mundo automaticamente.
 
-**🦸 Heróis Disponíveis (direita)** — todos os Atores que você preparou para a seleção.
-
-### Adicionar heróis é simples
-
-Arraste qualquer Ator diretamente para a zona de soltar **Heróis Disponíveis** — da barra lateral ou direto de um Compêndio. Solte uma **Pasta de Atores** inteira (incluindo suas subpastas) para adicionar todos os heróis dentro dela de uma vez. O módulo importa Atores de Compêndio para o mundo automaticamente, sem passos manuais.
-
-### Apresentação por herói
-
-Clique no botão ✏️ **Editar** em qualquer linha de herói para personalizar:
+O botão de lápis de um herói abre o editor de apresentação.
 
 ![O editor de apresentação por herói — imagens de card e detalhe, uma descrição em texto rico e caixas de função](config-actor.webp)
 
-- **Imagem do card** — miniatura exibida na grade de seleção, com pré-visualização ao vivo
-- **Imagem de detalhe** — arte maior exibida quando um jogador abre o painel de detalhes do herói, com pré-visualização ao vivo
-- **Descrição** — campo de texto rico (negrito, itálico, links, o que você precisar) exibido quando um jogador inspeciona o herói
-- **Funções** — marque quais funções este herói pode preencher
-
-### 👁️ Oculte heróis seletivamente
-
-Alterne o botão de visibilidade em qualquer herói para **ocultá-lo da galeria dos jogadores** sem removê-lo da lista. Heróis ocultos permanecem invisíveis para os jogadores até você revelá-los — perfeito para revelações no meio da campanha ou para manter personagens-surpresa fora da tela até o momento dramático certo.
-
-### Atribuição direta
-
-Precisa pular a tela de seleção por completo? Arraste a linha de um herói diretamente para o espaço de um jogador e confirme o pop-up. O módulo cuida da propriedade e da vinculação do personagem em um único passo.
-
-### Liberando uma reivindicação
-
-Mudou de ideia? Clique no botão **Desatribuir** ao lado do personagem reivindicado de qualquer jogador para liberar o herói — a propriedade é revogada e o herói volta à lista de disponíveis automaticamente. (Os jogadores também podem liberar o próprio herói pela tela de seleção — veja [Já tem um herói?](#já-tem-um-herói))
-
-### Deixando os jogadores inspecionarem fichas
-
-Quando **Permitir Ver Fichas de Personagem** está ativado, os jogadores ganham um botão **Ver Ficha de Personagem** em cada herói não reivindicado. O acesso é concedido **sob demanda** — apenas ao jogador que clica em Ver, e apenas para aquele herói (vários jogadores podem espiar o mesmo herói ao mesmo tempo). Ele é revogado automaticamente quando o herói é reivindicado.
-
-O painel da Lista mantém isso organizado para você:
-
-- Cada herói mostra um **👁️ indicador de olho** com o número de jogadores que podem vê-lo no momento; passe o mouse para ver exatamente quem.
-- O botão **Limpar Permissões de Visualização** revoga toda visualização pendente em um clique.
-- Sempre que houver jogadores com permissões de visualização pendentes, um botão de atalho exclusivo do Mestre (com um ponto de alerta) aparece no **cabeçalho do diretório de Atores** e leva direto a este painel.
-
-A limpeza também é automática: concessões pendentes são corrigidas no carregamento do mundo, e desligar a opção limpa todas. O acesso revogado retorna à propriedade **Padrão** do mundo em vez de ser fixado em "Nenhum".
-
-### Enviando a tela aos jogadores
-
-- **Abrir para Todos os Jogadores** — envia a tela de seleção para todos os jogadores conectados de uma vez.
-- **Abrir para [Jogador]** — envia para um jogador específico a partir da linha dele.
-- **Pré-visualizar** — abre uma pré-visualização local somente leitura na sua própria tela para você conferir como a lista aparece antes de torná-la pública.
-
----
-
-## 🔊 Sons Atmosféricos
-
-A tela de seleção toca sutis sinais sonoros para intensificar o clima:
-
-| Sinal | Quando |
+| Campo | Onde aparece |
 |---|---|
-| **Passar o mouse** | O cursor passa sobre um card de herói |
-| **Selecionar** | O painel de detalhes abre |
-| **Confirmar** | Um herói é reivindicado |
+| **Imagem do Card** | A miniatura quadrada na galeria. Vazio, usa o retrato do Ator. |
+| **Imagem de Detalhe** | A arte grande no painel lateral. Vazio, usa a imagem do card. |
+| **Descrição** | O texto que os jogadores leem no painel lateral. |
+| **Origem da Descrição** | De onde vem esse texto (veja [Descrições da ficha do Ator](#descrições-da-ficha-do-ator)). |
+| **Funções** | As funções que este herói pode cumprir. |
 
-Os três sons e o volume principal são configuráveis em **Sons da Seleção** nas configurações do módulo. Você pode apontar cada sinal para qualquer arquivo de áudio na sua pasta de dados do Foundry.
+O que mais dá para fazer neste painel:
 
----
+- Ocultar um herói dos jogadores sem tirá-lo da lista, útil para um personagem que só aparece no meio da campanha.
+- Arrastar um herói sobre um jogador para atribuí-lo direto, sem a tela de seleção. Você precisa confirmar.
+- Desatribuir o personagem de um jogador. A propriedade é removida e o herói fica disponível de novo.
+- Clicar em **Mostrar aos Jogadores** para abrir a tela para todos os conectados, ou usar o botão na linha de um jogador para abrir só para ele.
+- Clicar em **Pré-visualizar** para ver a tela antes dos jogadores.
 
-## 🎨 Fundo da Tela de Seleção
+### Permissões de ficha
 
-Dê à galeria um pano de fundo em **Configurações → Configurações de Módulos → Fundo da Seleção → Configurar Fundo**:
+Reivindicar um herói não remove as visualizações que o jogador abriu em outros heróis. Cada herói mostra um olho com o número de jogadores que podem vê-lo, e passar o mouse lista os nomes. **Limpar Permissões** remove essas visualizações em um clique. Enquanto houver visualizações pendentes, o diretório de Atores também tem um botão que leva a este painel.
 
-- Suporta **imagens** estáticas (`.jpg`, `.png`, `.webp`, …) e **vídeos** em loop (`.mp4`, `.webm`); vídeos sempre tocam sem som.
-- Uma **sobreposição escura** ajustável (0–100% de opacidade) fica entre o fundo e o conteúdo, mantendo os cards de herói e o texto legíveis com qualquer brilho de fundo.
-- As mudanças são transmitidas a todos os clientes conectados imediatamente — a tela de seleção atualiza ao vivo, sem necessidade de recarregar.
+As visualizações pendentes também são removidas quando você desliga **Permitir Ver Fichas de Personagem** e quando o mundo carrega. A permissão volta para o padrão do Ator. O herói reivindicado pelo jogador não é afetado.
 
----
+## Funções e composição do grupo
 
-## ⚙️ Configurações
+As funções são opcionais. Elas ajudam um grupo que quer uma composição equilibrada.
 
-O Claim Your Hero é configurado em **Configurações → Configurações de Módulos**. Quatro painéis fazem o trabalho pesado:
+![O editor de Funções da Equipe — o catálogo de funções à esquerda e a composição recomendada à direita](config-roles.webp)
 
-| Painel | O que ele abre |
+Clique em **Configurar Funções** nas configurações do módulo, ou em **Funções** no painel da Lista. O módulo vem com oito funções: Tanque, Curandeiro, DPS Corpo a Corpo, DPS à Distância, Suporte, Controlador, Batedor e Diplomata. Você pode mudar o nome, a descrição e o ícone de cada uma, criar as suas com **Adicionar Função**, excluir as que não usa ou voltar ao conjunto original com **Restaurar Padrões**. Uma função excluída some dos heróis e da recomendação.
+
+Ao lado da lista, marque as funções que o grupo deve cobrir. A tela de seleção passa a mostrar uma barra com elas e indica quais já estão cobertas e quais faltam conforme os heróis são reivindicados.
+
+## Descrições da ficha do Ator
+
+Normalmente os jogadores leem o texto que você escreve no editor de apresentação. O módulo também pode ler da ficha do Ator, assim o texto fica em um lugar só. Clique em **Descrição** no painel da Lista:
+
+- **Ler Descrição da Ficha do Ator** é o padrão dos heróis configurados para herdar. Quando o campo da ficha está vazio, aparece o seu texto.
+- **Campo de Descrição do Ator** é o caminho do campo a ler, por exemplo `system.details.biography.value`. Ele já vem preenchido em dnd5e e Daggerheart. Em outros sistemas você o digita, e o painel tem um link para pedir suporte nativo. **Restaurar Campo Padrão** traz o caminho original de volta.
+
+Segredos do Mestre na descrição do Ator não aparecem para os jogadores.
+
+Cada herói pode ignorar a escolha global com **Origem da Descrição**:
+
+| Modo | O que mostra |
 |---|---|
-| **Lista de Heróis → Configurar Lista** | O painel da Lista do Mestre (jogadores, heróis, atribuição) |
-| **Funções da Equipe → Configurar Funções** | O catálogo de funções e a composição recomendada |
-| **Sons da Seleção → Configurar Sons** | Sinais de passar o mouse / selecionar / confirmar e volume |
-| **Fundo da Seleção → Configurar Fundo** | Pano de fundo de imagem ou vídeo para a galeria |
+| **Herdar da configuração global** | Segue a opção acima |
+| **Da ficha do Ator (personalizado como alternativa)** | A ficha, ou o seu texto quando a ficha está vazia |
+| **Apenas texto personalizado** | O seu texto |
 
-Além de dois interruptores de mundo:
+## Sons e fundo
 
-| Configuração | Padrão | O que faz |
+**Configurar Sons** define o som tocado quando o cursor passa sobre um card, quando um herói é selecionado e quando uma reivindicação é confirmada, além de um volume único para os três. Serve qualquer arquivo de áudio dos seus dados do Foundry.
+
+**Configurar Fundo** coloca uma imagem ou um vídeo em loop atrás da galeria. Os vídeos tocam sem som. Uma sobreposição escura com opacidade ajustável mantém os cards legíveis. O mesmo painel muda o título no topo da tela. As mudanças aparecem na hora nas telas dos jogadores.
+
+## Configurações
+
+Todas ficam nas configurações do jogo, na parte do Claim Your Hero.
+
+| Botão | O que abre |
+|---|---|
+| **Configurar Lista** | Jogadores, heróis e atribuições |
+| **Configurar Funções** | As funções e a composição recomendada |
+| **Configurar Sons** | Os três sons e o volume |
+| **Configurar Fundo** | O fundo e o título da tela |
+
+| Opção | Padrão | O que faz |
 |---|---|---|
-| **Abrir Seleção Automaticamente** | Ligado | Mostra a tela aos jogadores que se conectam sem um personagem atribuído (requer pelo menos um herói na lista) |
-| **Permitir Ver Fichas de Personagem** | Ligado | Permite que os jogadores abram a ficha completa de um herói pela tela de seleção. O acesso de observador é concedido sob demanda apenas ao jogador que clica em Ver, e é removido novamente assim que ele reivindica um herói, quando a opção é desligada ou no próximo carregamento do mundo. |
+| **Abrir Seleção Automaticamente** | Ligado | Abre a tela para quem se conecta sem personagem, quando há pelo menos um herói na lista |
+| **Permitir Ver Fichas de Personagem** | Ligado | Deixa os jogadores abrirem a ficha de um herói pela tela de seleção |
 
----
+## Instalação
 
-## ⚡ Tempo Real & Sem Conflitos
-
-O Claim Your Hero usa a camada de socket nativa e o sistema de consultas do Foundry, então cada escolha fica visível a todos os clientes conectados no instante em que acontece. O cliente do Mestre age como autoridade: quando um jogador confirma, a reivindicação é validada no lado do servidor antes de qualquer mudança de permissão — eliminando condições de corrida mesmo quando dois jogadores clicam simultaneamente.
-
----
-
-## 🚀 Primeiros Passos
-
-1. Instale o módulo e ative-o no seu mundo.
-2. Abra **Configurações → Configurações de Módulos → Lista de Heróis → Configurar Lista**.
-3. Arraste seus Atores (da barra lateral, de uma pasta ou de um Compêndio) para a zona **Heróis Disponíveis**.
-4. Opcionalmente, personalize as imagens, a descrição e as funções de cada herói com o botão ✏️.
-5. (Opcional) Configure as **Funções da Equipe** e uma **composição recomendada** para que os jogadores possam equilibrar o grupo.
-6. Use **Pré-visualizar** para ver como a galeria fica antes dos seus jogadores.
-7. Quando seus jogadores se conectarem, a tela de seleção abre automaticamente — ou envie-a manualmente com **Abrir para Todos os Jogadores**.
-8. Assista a eles discutirem sobre quem fica com o paladino.
-
----
-
-## 🚀 Instalação
-
-Instale pelo navegador de Módulos do Foundry VTT ou use este link de manifesto:
+O Claim Your Hero precisa do Foundry VTT v14. Instale pelo navegador de módulos ou use este link de manifesto:
 
 ```
 https://github.com/brunocalado/claim-your-hero/releases/latest/download/module.json
 ```
 
----
+Depois:
 
-## 🐛 Relatos de Bugs & Pedidos de Funcionalidades
+1. Ative o módulo no seu mundo.
+2. Abra a lista e arraste seus Atores para ela.
+3. Defina imagens, descrições e funções, se quiser.
+4. Confira o resultado em **Pré-visualizar**.
+5. Quando os jogadores se conectarem, a tela abre para quem não tem personagem.
+
+## Relatos de bugs e pedidos de funcionalidades
 
 https://github.com/brunocalado/claim-your-hero/issues
 
----
-
-## 📜 Créditos & Licença
+## Créditos e licença
 
 Distribuído sob a [LICENSE](../LICENSE).
 
